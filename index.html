@@ -69,6 +69,9 @@ nav.menu>a:hover,nav.menu .dd>a:hover{background:var(--paper)}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .hero-visual{position:relative;height:500px}
 .ph{background:repeating-linear-gradient(135deg,#22262c 0 14px,#1d2126 14px 28px);border:1px solid #2f343b;border-radius:6px;position:absolute;display:flex;align-items:flex-end;padding:14px;color:#7E858F}
+.hero .ph.a.photo{inset:40px 0 40px 0;background-position:94% center}
+.ph.photo{background-size:cover!important;background-position:center;background-repeat:no-repeat;border-color:transparent}
+.fgrid .ph.photo{background-color:#ddd}
 .ph .tag{background:rgba(0,0,0,.55);padding:6px 10px;border-radius:3px;font:500 11px var(--mono);letter-spacing:.06em;color:#C5CAD1}
 .ph.a{inset:0 0 120px 60px;align-items:flex-start}
 .ph.b{left:0;bottom:0;width:58%;height:200px;background:repeating-linear-gradient(135deg,#2a1513 0 14px,#24110f 14px 28px);border-color:#4a201c}
@@ -106,10 +109,10 @@ section.s{padding:110px 0}
 
 /* factory */
 .factory{background:var(--paper)}
-.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:340px 200px;gap:14px}
 .fgrid .ph{position:relative;inset:auto;background:repeating-linear-gradient(135deg,#e7e8e5 0 14px,#e0e1de 14px 28px);border-color:#d6d8d4;color:var(--mute)}
 .fgrid .ph .tag{background:#fff;color:var(--ink)}
-.fgrid .ph:first-child{grid-row:span 2}
+.fgrid .ph:first-child{grid-column:span 4}
 .cap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:14px;background:var(--ink);color:#fff;border-radius:6px;overflow:hidden}
 .cap div{padding:26px;border-right:1px solid #2b3038}
 .cap div:last-child{border:0}
@@ -233,8 +236,8 @@ footer .logo{color:#fff}
   .stats .wrap,.cap,.wgrid,.timeline{grid-template-columns:1fr 1fr}
   .pgrid,.tri{grid-template-columns:1fr}
   .sectors{grid-template-columns:repeat(3,1fr)}
-  .fgrid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}
-  .fgrid .ph:first-child{grid-column:span 2;grid-row:auto}
+  .fgrid{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+  .fgrid .ph:first-child{grid-column:span 2;grid-row:auto;background-position:65% center}
   .fcols{grid-template-columns:1fr 1fr}
   .s-head{flex-direction:column;align-items:flex-start}
   .catalog .box{grid-template-columns:1fr;padding:30px}
@@ -281,9 +284,7 @@ footer .logo{color:#fff}
         </div>
       </div>
       <div class="hero-visual">
-        <div class="ph a"><span class="tag">FOTO AÉREA DA FÁBRICA · substituir</span></div>
-        <div class="ph b"><span class="tag">LINHA DE EXTRUSÃO</span></div>
-        <div class="ph c"><span class="tag">BOBINAS / ESTOQUE</span></div>
+        <div class="ph a photo" style="background-image:linear-gradient(180deg,rgba(17,19,22,0) 55%,rgba(17,19,22,.55)),url(assets/img/fachada-banfilme.webp)"><span class="tag">FÁBRICA BANFILME · GUARULHOS/SP</span></div>
       </div>
     </div>
   </section>
@@ -312,7 +313,7 @@ footer .logo{color:#fff}
         <p>Comprador industrial precisa saber quem fabrica. Aqui entram fotos reais da planta, da extrusão, do controle de qualidade e da expedição.</p>
       </div>
       <div class="fgrid reveal">
-        <div class="ph"><span class="tag">FOTO AÉREA / FACHADA</span></div>
+        <div class="ph photo" style="background-image:url(assets/img/fachada-banfilme.webp)"><span class="tag">FACHADA · GUARULHOS/SP</span></div>
         <div class="ph"><span class="tag">EXTRUSÃO</span></div>
         <div class="ph"><span class="tag">REBOBINAMENTO</span></div>
         <div class="ph"><span class="tag">CONTROLE DE QUALIDADE</span></div>

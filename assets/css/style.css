@@ -287,7 +287,7 @@ footer a:hover{color:var(--red)}
 .pagehead .deco,.phero .deco{width:420px;right:-110px;top:-90px;transform:rotate(24deg);opacity:.55}
 .phero .wrap,.pagehead .wrap{position:relative;z-index:1}
 @media(max-width:980px){
-.hero-deco .d-red{width:320px;right:-120px;bottom:-140px}
+.hero-deco .d-red{display:none}
 .hero-deco .d-gray{display:none}
 .pagehead .deco,.phero .deco{width:260px;right:-120px}
 }

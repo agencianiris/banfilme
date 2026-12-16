@@ -27,6 +27,9 @@ var topic=document.getElementById("topic");
 if(topic){try{var a=new URLSearchParams(location.search).get("assunto");if(a)topic.value=a}catch(e){}}
 var f=document.getElementById("cform");
 if(f)f.addEventListener("submit",function(e){e.preventDefault();document.getElementById("okmsg").style.display="block"});
+// galeria: ampliar foto
+var lb=document.createElement("div");lb.className="lb";lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+document.addEventListener("click",function(e){var a=e.target.closest("[data-lb]");if(a){e.preventDefault();lb.firstChild.src=a.getAttribute("href");lb.classList.add("on")}else if(e.target.closest(".lb"))lb.classList.remove("on")});
 // animação de entrada
 var els=document.querySelectorAll(".reveal");
 if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}

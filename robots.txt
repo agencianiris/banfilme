@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://banfilme.pages.dev/sitemap.xml
+Sitemap: https://www.banfilme.com.br/sitemap.xml
